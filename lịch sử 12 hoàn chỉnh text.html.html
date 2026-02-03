@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>điện biên phủ (1954)</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+ body {
+    font-family: "Times New Roman", Times, serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fdfaf0;
+    color: #000000; /* Thiết lập màu đen cơ bản */
+    font-size: 26px; /* Cỡ chữ gốc 26px */
+}
+
+/* 2. ƯU TIÊN TRUNG BÌNH: Định dạng thông qua lớp (Class) và thẻ con */
+/* Sử dụng tổ hợp bộ chọn để tăng tính cụ thể (Specificity) */
+.container section p, 
+.container section ul li, 
+.container section ol li {
+    color: #000000;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Tăng ưu tiên cho nội dung bên trong phần giới thiệu */
+div.intro p {
+    color: #000000;
+    font-size: 26px;
+}
+
+/* 3. ƯU TIÊN CAO: Các bộ chọn ID hoặc thuộc tính riêng biệt */
+#top {
+    background-color: #E8E8E8;
+    color: black;
+    padding: 30px 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em; /* Cỡ chữ tiêu đề tính theo đơn vị tương đối em */
+    text-transform: uppercase;
+}
+
+/* 4. ĐỊNH DẠNG KHUNG VÀ THÀNH PHẦN KHÁC */
+.container {
+    max-width: 1000px; /* Tăng chiều rộng để phù hợp cỡ chữ 26px */
+    margin: 20px auto;
+    background:white;
+    padding: 30px;
+    border: 1px solid #ddd;
+}
+h2 {
+    text-align: center;
+    text-transform: uppercase; /* Tuỳ chọn: Viết hoa cho giống phong cách của bạn */
+    margin-top: 40px;
+}
+h3 {
+    color: #000080;
+    border-bottom: 2px solid #000080;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Tăng ưu tiên cho Form để đảm bảo cỡ chữ đồng nhất */
+.links-section form label,
+.links-section form input,
+.links-section form textarea {
+    font-size: 26px;
+    color: #000000;
+}
+
+/* Hình ảnh */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    border: 3px solid #eee;
+}
+img {
+    max-width: 100%;       /* Đảm bảo ảnh không tràn màn hình */
+    height: auto;          /* Giữ đúng tỉ lệ ảnh */
+    display: block;        /* Loại bỏ khoảng trắng thừa dưới ảnh */
+    margin: 25px auto;     /* Căn giữa và tạo khoảng cách trên dưới */
+    
+    /* Trang trí khung */
+    border: 10px solid #696969;    /* Viền trắng bao quanh ảnh */
+    outline: 5px solid #cccccc;   /* Đường viền mảnh ngoài cùng */
+    border-radius: 10px;           /* Bo góc nhẹ */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3); /* Đổ bóng mịn */
+    transition: transform 1.5s;    /* Hiệu ứng mượt mà khi di chuột vào */
+}
+
+/* Chân trang */
+.conclusion {
+    text-align: center;
+    font-size: 1.2em;
+    color: #aa0000;
+    border-top: 1px double #aa0000;
+}
+
+/* Liên kết */
+a {
+    color: #000080;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+/* Ưu tiên 1: Áp dụng cho mọi thẻ p */
+h4 {
+    color: #000000;             /* Màu chữ */
+    background-color: #999999;  /* Màu nền */
+    padding: 7px;              /* Khoảng cách đến viền */
+    font-weight: 200;           /* Độ dày chữ (bình thường) */
+    border-radius: 7px;         /* Bo góc */
+}
+  .gradient-bg {
+        background: linear-gradient(135deg, #2e7d32, #1b5e20); /* Màu xanh lá đậm phù hợp quân đội */
+        border: none;
+    }
+   </style>
+
+</head>
+
+<body>
+
+    <header>
+
+         <header id="top">
+
+        <h1>CHIẾN THẮNG ĐIỆN BIÊN PHỦ (1954)</h1>
+
+        <p>Một Thiên Sử Vàng Của Dân Tộc Việt Nam</p>
+
+    </header>
+
+
+
+    <div class="intro">
+
+        <h2><b>giới thiệu ngắn</b></h2>
+
+        <p>Chiến thắng Điện Biên Phủ là đỉnh cao của cuộc kháng chiến chống thực dân Pháp (1945-1954), là thắng lợi vĩ đại đầu tiên của một dân tộc thuộc địa nhỏ yếu đã đánh bại một đế quốc thực dân hùng mạnh. Sự kiện này đã đi vào lịch sử dân tộc Việt Nam như một Bạch Đằng, một Chi Lăng, hay một Đống Đa của thế kỷ XX.</p> 
+
+    </div>
+
+
+
+    <section>
+
+        <h3>I. Bối cảnh lịch sử</h3>
+
+        <p>Sau nhiều thất bại liên tiếp trên các chiến trường, thực dân Pháp và can thiệp Mỹ đã xây dựng Điện Biên Phủ thành một tập đoàn cứ điểm quân sự kiên cố nhất Đông Dương, với hy vọng thu hút và tiêu diệt chủ lực của Quân đội nhân dân Việt Nam, từ đó xoay chuyển cục diện chiến tranh.</p>
+
+    </section>
+
+
+    <section>
+
+        <h3>II. Diễn biến chính</h3>
+
+        <p>Chiến dịch Điện Biên Phủ diễn ra trong 56 ngày đêm, từ ngày 13 tháng 3 đến ngày 7 tháng 5 năm 1954, dưới sự chỉ huy tài tình của Đại tướng Võ Nguyên Giáp. Chiến dịch được chia làm ba đợt:</p>
+
+        <ul>
+
+            <li><strong>Đợt 1 (13/3 - 17/3):</strong> Tiêu diệt các cứ điểm Him Lam và Độc Lập, bức hàng cứ điểm Bản Kéo, phá vỡ cửa ngõ phía Bắc của tập đoàn cứ điểm.</li>
+
+            <img src="images/đợt 1.jpg" alt="đợt-1">
+
+            <li><strong>Đợt 2 (30/3 - 30/4):</strong> Đánh chiếm các ngọn đồi phía Đông (E1, D1, C1, A1), thắt chặt vòng vây.</li>
+
+            <img src="images/đợt 2.jpg" alt="đợt-2">
+
+            <li><strong>Đợt 3 (01/5 - 07/5):</strong> Tấn công tổng lực khu trung tâm Mường Thanh, buộc địch đầu hàng. Lá cờ "Quyết chiến Quyết thắng" tung bay trên nóc hầm Tướng Đờ Cát (De Castries).</li>
+
+            <img src="images/đợt 3.jpg" alt="đợt-3">
+
+        </ul>
+
+    </section>
+
+
+
+    <section>
+
+        <h3>III. Ý nghĩa lịch sử</h3>
+
+        <h4>Chiến thắng Điện Biên Phủ có ý nghĩa to lớn:</h4>
+
+        <ol>
+
+            <li>Kết thúc thắng lợi cuộc kháng chiến chống Pháp, giải phóng hoàn toàn miền Bắc.</li>
+
+            <li>Giáng đòn quyết định vào chủ nghĩa thực dân cũ, buộc chính phủ Pháp phải ký Hiệp định Giơ-ne-vơ.</li>
+
+            <li>Cổ vũ mạnh mẽ phong trào giải phóng dân tộc trên toàn thế giới, đặc biệt là ở châu Phi và Mỹ Latinh.</li>
+
+            <h2> <b>tài liệu tham khảo</b></h2>
+
+            <li><a href="https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_%C4%90i%E1%BB%87n_Bi%C3%AAn_Ph%E1%BB%A7">chiến dịch điện biên phủ</a></li>
+
+            <li><a href="https://nhandan.vn/chien-thang-dien-bien-phu-dinh-cao-cua-nghe-thuat-quan-su-viet-nam-post877876.html">chiến thắng điện biên phủ</a></li>
+
+        </ol>
+
+    </section>
+
+     <div class="conclusion">
+
+        <h4>Vinh quang thuộc về dân tộc Việt Nam anh hùng!</h4>
+
+    </div>
+  <!-- FORM GÓP Ý -->
+        <div class="max-w-2xl mx-auto my-12">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 border border-green-100">
+                <h2 class="text-2xl font-semibold text-green-800 mb-6 flex items-center">📝 Thông tin góp ý</h2>
+                <form id="personalForm" class="space-y-6 text-lg">
+                    <div>
+                        <label class="block text-sm font-medium text-green-700">Họ và tên</label>
+                        <input type="text" id="fullName" required class="w-full px-4 py-2 border-2 border-green-200 rounded-lg focus:border-green-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-green-700">Ngày sinh</label>
+                        <input type="date" id="birthDate" required class="w-full px-4 py-2 border-2 border-green-200 rounded-lg">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-green-700">Góp ý</label>
+                        <textarea id="hobbies" rows="3" required class="w-full px-4 py-2 border-2 border-green-200 rounded-lg resize-none"></textarea>
+                    </div>
+                    <button type="submit" class="w-full gradient-bg text-white font-semibold py-3 rounded-lg hover:opacity-90 transition-all">✨ Thêm thông tin</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- BẢNG HIỂN THỊ -->
+        <div class="max-w-4xl mx-auto mb-10">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden border">
+                <div class="gradient-bg px-6 py-4"><h2 class="text-xl font-bold text-white m-0">👥 Danh sách ý kiến</h2></div>
+                <table class="w-full text-left border-collapse">
+                    <thead class="bg-green-50 text-green-900">
+                        <tr>
+                            <th class="px-4 py-3 border-b">STT</th>
+                            <th class="px-4 py-3 border-b">Họ tên</th>
+                            <th class="px-4 py-3 border-b">Tuổi</th>
+                            <th class="px-4 py-3 border-b">Ý kiến</th>
+                            <th class="px-4 py-3 border-b">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody id="personalTable">
+                        <tr id="emptyRow"><td colspan="5" class="px-6 py-10 text-center text-gray-400 italic">Chưa có dữ liệu đóng góp...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <p class="text-center mt-10"><a href="#top" class="text-blue-800 font-bold hover:underline">▲ Quay về trang đầu</a></p>
+    </div>
+
+    <!-- JAVASCRIPT XỬ LÝ -->
+    <script>
+        document.getElementById('personalForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('fullName').value;
+            const date = document.getElementById('birthDate').value;
+            const content = document.getElementById('hobbies').value;
+            const age = new Date().getFullYear() - new Date(date).getFullYear();
+
+            const emptyRow = document.getElementById('emptyRow');
+            if (emptyRow) emptyRow.remove();
+
+            const table = document.getElementById('personalTable');
+            const row = document.createElement('tr');
+            row.className = "border-b hover:bg-gray-50";
+            row.innerHTML = `
+                <td class="px-4 py-3">${table.rows.length + 1}</td>
+                <td class="px-4 py-3 font-semibold">${name}</td>
+                <td class="px-4 py-3">${age}</td>
+                <td class="px-4 py-3 text-gray-600">${content}</td>
+                <td class="px-4 py-3"><button onclick="this.closest('tr').remove()" class="text-red-500 hover:font-bold">Xóa</button></td>
+            `;
+            table.appendChild(row);
+            this.reset();
+        });
+    </script>
+</body>
+</html>
